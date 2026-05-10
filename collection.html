@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <div
+      class="flex justify-between sm:justify-center sm:gap-10 items-center md:text-2xl p-2 bg-black text-white"
+      id="ad"
+    >
+      <p>
+        Sign Up and <span class="font-bold">GET 20% OFF</span> for your first
+        Order
+      </p>
+      <div>
+        <p class="md:text-3xl cursor-pointer md:mb-1" id="cbtn">x</p>
+      </div>
+    </div>
+
+    <!-- responsive nav -->
+
+    <nav class="flex justify-between p-4 items-center bg-white sticky top-0 z-3">
+      <h1 class="text-3xl font-extrabold">Nostra</h1>
+      <p class="md:hidden cursor-pointer" id="menuopen">
+        <i class="fa-solid fa-bars"></i>
+      </p>
+      <ul class="hidden md:flex gap-12 text-lg">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="">New Arrival</a></li>
+        <li><a href="">Most Wanted</a></li>
+        <li><a href="collection.html">Collections</a></li>
+        <li><a href="#" class="open-contact">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <!-- menu -->
+
+    <div class="menucontainer text-white text-lg p-4 list-none">
+      <p class="text-right cursor-pointer" id="menuclose">x</p>
+      <ul class="flex flex-col gap-3">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="">New Arrival</a></li>
+        <li><a href="">Most Wanted</a></li>
+        <li><a href="collection.html">Collections</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="maincontainer p-6 my-10 flex">
+
+        <div class="sidebar mr-8">
+            <div class="occassion mb-4">
+                <h1 class="text-lg md:text-3xl font-extrabold mb-2">Occasion</h1>
+                <ul>
+                    <li class="text-lg md:text-2xl"><input type="checkbox" class="list-none mx-2 md:mx-3">Summer</li>
+                    <li class="text-lg md:text-2xl"><input type="checkbox" class="list-none mx-2 md:mx-3">Party</li>
+                    <li class="text-lg md:text-2xl"><input type="checkbox" class="list-none mx-2 md:mx-3">beach</li>
+
+                </ul>
+            </div>
+
+            <div class="color mb-4">
+                <h1 class="text-lg md:text-3xl font-extrabold mb-2">Colors</h1>
+                <ul>
+                    <li class="text-lg md:text-2xl"><input type="checkbox" class="list-none mx-2 md:mx-3">Red</li>
+                    <li class="text-lg md:text-2xl"><input type="checkbox" class="list-none mx-2 md:mx-3">Blue</li>
+                    <li class="text-lg md:text-2xl"><input type="checkbox" class="list-none mx-2 md:mx-3">White</li>     
+                    <li class="text-lg md:text-2xl"><input type="checkbox" class="list-none mx-2 md:mx-3">Green</li>  
+                </ul>
+            </div>
+
+            <div class="arrival">
+                <h1 class="text-lg md:text-3xl font-extrabold mb-2">Arrivals</h1>
+                <ul>
+                    <li class="text-lg md:text-2xl"><input type="checkbox" name="" id="" class="list-none mx-2 md:mx-3">New</li>
+                    <li class="text-lg md:text-2xl"><input type="checkbox" name="" id="" class="list-none mx-2 md:mx-3">Old</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="dress-section  pl-8">
+            <div class="inp-cont border border-solid border-black rounded-lg flex items-center p-2">
+                <input type="text" class="" style="width: 100%;" placeholder="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <div class="dress-container grid grid-cols-1 md:grid-cols-3 gap-8 my-10">
+                <div class="dress-card">
+                    <img src="./media/d1.jpg" alt="" style="width: 60%" class="rounded-xl">
+                    <h1 class="md:text-3xl">Floral Summer Shirt</h1>
+                    <p class="">&#8377;220</p>
+                </div>
+
+                <div class="dress-card">
+                    <img src="./media/d2.jpg" alt="" style="width: 60%" class="rounded-xl">
+                    <h1 class="md:text-3xl">Floral Summer Shirt</h1>
+                    <p>&#8377;250</p>
+                </div>
+
+                <div class="dress-card">
+                    <img src="./media/d3.jpg" alt="" style="width: 60%" class="rounded-xl">
+                    <h1 class="md:text-3xl">Floral Summer Shirt</h1>
+                    <p>&#8377;520</p>
+                </div>
+                <div class="dress-card">
+                    <img src="./media/d4.jpg" alt="" style="width: 60%" class="rounded-xl">
+                    <h1 class="md:text-3xl">Floral Summer Shirt</h1>
+                    <p>&#8377;270</p>
+                </div>
+
+                <div class="dress-card">
+                    <img src="./media/d5.jpg" alt="" style="width: 60%" class="rounded-xl">
+                    <h1 class="md:text-3xl">Floral Summer Shirt</h1>
+                    <p>&#8377;220</p>
+                </div>
+
+                <div class="dress-card">
+                    <img src="./media/d6.jpg" alt="" style="width: 60%" class="rounded-xl">
+                    <h1 class="md:text-3xl">Floral Summer Shirt</h1>
+                    <p>&#8377;220</p>
+                </div>
+
+                <div class="dress-card">
+                    <img src="./media/d7.jpg" alt="" style="width: 60%" class="rounded-xl">
+                    <h1 class="md:text-3xl">Floral Summer Shirt</h1>
+                    <p>&#8377;2200</p>
+                </div>
+
+                <div class="dress-card">
+                    <img src="./media/d8.jpg" alt="" style="width: 60%" class="rounded-xl">
+                    <h1 class="md:text-3xl">Floral Summer Shirt</h1>
+                    <p>&#8377;280</p>
+                </div>
+
+                <div class="dress-card">
+                    <img src="./media/d9.jpg" alt="" style="width: 60%" class="rounded-xl">
+                    <h1 class="md:text-3xl">Floral Summer Shirt</h1>
+                    <p>&#8377;820</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- inpt -->
+            <div class="input">
+        <h1 class="text-2xl md:text-6xl font-extrabold mt-28 mb-4">Join our News Letter</h1>
+        <p class=" text-xl md:text-3xl mb-8">Signup for our email newspaper to get exclusive discounts, updates, and more</p>
+        <input type="text" name="" id="" class="border border-black p-3"><br>
+        <p class="bg-black inline-block text-white px-6 py-2 mt-4 rounded text-3xl">Subscribe</p>
+       </div>
+
+       <div class="footer text-white p-8 mt-10">
+        <h1 class=" text-4xl md:text-7xl font-extrabold mb-4">Nostra</h1>
+        <p class="text-lg md:text-2xl mb-2">The Standard chunk of Lorem ipsum used since the 1500s is reprodused below for those interest</p>
+        <div class="emoji flex gap-5 text-lg md:text-2xl mb-3">
+          <p><i class="fa-brands fa-instagram"></i></p>
+          <p><i class="fa-brands fa-facebook"></i> </p>
+          <p><i class="fa-brands fa-twitter"></i></p>
+        </div>
+          <p class="text-lg md:text-2xl">&copy; Nostra.com</p>
+      </div>
+
+      <div class="flex ">
+        <div class=" bg-black"><h1>hi</h1></div>
+        <div class="flex-1"><h1>hi2</h1></div>
+      </div>
+
+      <!-- contact -->
+
+      <div class="contact p-6 text-white rounded-xl fixed top-0 hide" >
+        <div class="flex justify-between">
+          <h1 class="mb-5 md:text-4xl font-extrabold">Contact Us</h1>
+          <p class="text-base md:text-lg cursor-pointer close-contact">Close</p>
+        </div>
+        <div class="mb-6 md:px-8">
+            <label for=""
+               class="inline-block">Name:</label>
+            <input type="text" id="name" name="name" placeholder="John doe"
+               class="w-full p-2 md:p-4"/>
+         </div>
+         <div class="mb-6 md:px-8">
+            <label for=""
+               class="inline-block">Email:</label>
+            <input type="text" id="name" name="name" placeholder="abc@gmail.com"
+               class="w-full p-2 md:p-4/>
+         </div>
+         <div class="mb-6 md:px-8">
+            <label for=""
+               class="inline-block">Message:</label>
+            <input type="text" id="name" name="name" placeholder="Message"
+               class="w-full p-2 md:p-6"/>
+         </div>
+         <p class="mt-4 md:mt-8 md:ml-8 inline-block bg-blue-500 p-3 rounded-lg">Submit</p>
+         </div>
+
+         <div class="overlay hide">
+
+         </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

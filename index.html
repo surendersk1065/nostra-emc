@@ -1,0 +1,339 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Nostra</title>
+  </head>
+  <body>
+
+
+    <div
+      class="flex justify-between sm:justify-center sm:gap-10 items-center md:text-2xl p-2 bg-black text-white"
+      id="ad"
+    >
+      <p>
+        Sign Up and <span class="font-bold">GET 20% OFF</span> for your first
+        Order
+      </p>
+      <div>
+        <p class="md:text-3xl cursor-pointer md:mb-1" id="cbtn">x</p>
+      </div>
+    </div>
+
+    <!-- responsive nav -->
+
+    <nav class="flex justify-between p-4 items-center bg-white sticky top-0 z-3">
+      <h1 class="text-3xl font-extrabold">Nostra</h1>
+      <p class="md:hidden cursor-pointer" id="menuopen">
+        <i class="fa-solid fa-bars"></i>
+      </p>
+      <ul class="hidden md:flex gap-12 text-lg">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="">New Arrival</a></li>
+        <li><a href="">Most Wanted</a></li>
+        <li><a href="collection.html">Collections</a></li>
+        <li id=""><a href="#" class="open-contact">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <!-- menu -->
+
+    <div class="menucontainer text-white text-lg p-4 list-none">
+      <p class="text-right cursor-pointer" id="menuclose">x</p>
+      <ul class="flex flex-col gap-3">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="">New Arrival</a></li>
+        <li><a href="">Most Wanted</a></li>
+        <li><a href="collection.html">Collections</a></li>
+        <li><a href="contact.html" >Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- slider -->
+
+    <div class="slidercontainer text-center">
+        <div class="s-text flex items-center justify-around text-white">
+        <i class="fa-solid fa-angle-left text-6xl md:text-9xl self-center cursor-pointer"></i>
+
+        <div class="content mt-28">
+          <h1 class="text-2xl md:text-6xl">Level up your style with our</h1>
+          <p class="mt-2 text-lg">Summer Collection</p>
+          <p class=" text-lg mt-2 p-2 inline-block rounded cursor-pointer bg-white text-black">Shop Now</p>
+        </div>
+
+         <i class="fa-solid fa-angle-right text-6xl md:text-9xl self-center cursor-pointer"></i> 
+      </div>
+    </div>
+
+    <!-- brands -->
+    <div class="brand p-2 m:p-4">
+      <h1 class="text-lg md:text-4xl mb-2 md:mb-4">Brands</h1>
+      <div class="brand-container flex justify-between text-center">
+        <div class="b1">
+          <img src="./media/b1.png" alt="" class=" w-6 md:w-20">
+          <p class="md:text-2xl mt-2">Puma</p>
+        </div>
+        <div class="b2">
+          <img src="./media/b2.png" alt="" class="w-6 md:w-20">
+          <p class="md:text-2xl mt-2">Adidas</p>
+        </div>
+
+        <div class="b3">
+          <img src="./media/b3.png" alt="" class="w-6 md:w-20">
+          <p class="md:text-2xl mt-2">Simple</p>
+        </div>
+
+        <div class="b4">
+          <img src="./media/b4.png" alt="" class="w-6 md:w-20">
+          <p class="md:text-2xl mt-2">leaves</p>
+        </div>
+
+        <div class="b5">
+          <img src="./media/b5.png" alt="" class="w-6 md:w-20">
+          <p class="md:text-2xl mt-2">Behance</p>
+        </div>
+
+        <div class="b6">
+          <img src="./media/b6.png" alt="" class="w-6 md:w-20">
+          <p class="md:text-2xl mt-2">Twitch</p>
+        </div>
+
+        <div class="b7">
+          <img src="./media/b7.png" alt="" class="w-6 md:w-20">
+          <p class="md:text-2xl mt-2">Leaves</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="p-2 md:p-4 flex justify-between items-center mt-14">
+      <h1 class="md:text-4xl font-bold w-28 md:w-72">We Provide Best Customer Experiences</h1>
+      <p class="md:text-2xl">|| We ensure that our customer have the best shopping experience</p>
+    </div>
+    
+
+      <div class="proscontainer grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-4 gap-8 mt-6 px-4">
+        <div class="p1 p-4">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 md:w-14">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+          </svg>
+          <p class="mt-4 font-extrabold md:text-2xl">Original Product</p>
+          <p class="text-xs md:text-base mt-2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, consequuntur.</p>
+        </div>
+
+        <div class="p2 p-4">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 md:w-14">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 0 1-6.364 0M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Z" />
+          </svg>
+          <p class="mt-4 font-extrabold md:text-2xl">Satisfaction Guarantee</p>
+          <p class="text-xs md:text-base mt-2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, consequuntur.</p>
+        </div>
+
+        <div class="p3 p-4">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" class="w-6 md:w-14">
+          <path strokeLinecap="round" strokeLinejoin="round" d="M9.53 16.122a3 3 0 0 0-5.78 1.128 2.25 2.25 0 0 1-2.4 2.245 4.5 4.5 0 0 0 8.4-2.245c0-.399-.078-.78-.22-1.128Zm0 0a15.998 15.998 0 0 0 3.388-1.62m-5.043-.025a15.994 15.994 0 0 1 1.622-3.395m3.42 3.42a15.995 15.995 0 0 0 4.764-4.648l3.876-5.814a1.151 1.151 0 0 0-1.597-1.597L14.146 6.32a15.996 15.996 0 0 0-4.649 4.763m3.42 3.42a6.776 6.776 0 0 0-3.42-3.42" />
+          </svg>
+          <p class="mt-4 font-extrabold md:text-2xl">New Arrival Everyday</p>
+          <p class="text-xs md:text-base mt-2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, consequuntur.</p>
+        </div>
+
+        <div class="p4 p-4">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 md:w-14">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 0 0-10.026 0 1.106 1.106 0 0 0-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+            </svg>
+            <p class="mt-4 font-extrabold md:text-2xl">Fast & Free Shipping</p>
+            <p class="text-xs md:text-base mt-2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, consequuntur.</p>
+          </div>
+      </div>
+
+      <!-- arrivals -->
+       <div class="arrivals p-4">
+        <h1 class="text-3xl font-extrabold mb-4">New Arrivals</h1>
+
+        <div class="arrival-container flex justify-between gap-5">
+          <div class="a1 mb-5 md:mb-0">
+            <div class="relative new z-1">
+                <img src="./media/a1.jpg" alt=""  class="">
+            <p class="absolute top-44 left-32 bg-white p-2 rouded z-1">Shop Now</p>
+            </div>
+          </div>
+
+          <div class="a1 ">
+            <div class="relative new z-1">
+                <img src="./media/a2.jpg" alt=""  class="">
+            <p class="absolute top-44 left-32 bg-white p-2 rouded">Shop Now</p>
+            </div>
+          </div>
+
+          <div class="a1 ">
+            <div class="relative new z-1">
+                <img src="./media/a-3.jpg" alt=""  class="">
+            <p class="absolute top-44 left-32 bg-white p-2 rouded">Shop Now</p>
+            </div>
+          </div>
+
+          <div class="a1 ">
+            <div class="relative new z-1">
+                <img src="./media/a-4.jpg" alt="" class="">
+            <p class="absolute top-44 left-32 bg-white p-2 rouded">Shop Now</p>
+            </div>
+          </div>
+        </div>
+       </div>
+
+       <div class="wanted">
+        <h1 class="text-3xl font-extrabold p-4" >Most Wanted</h1>
+
+        <div class="wanted-container flex gap-5">
+
+          <div class="w">
+            <div class="relative img">
+              <img src="./media/w1.jpg" alt="">
+              <p class="absolute bg-red-500 px-4 py-2 text-white top-4 left-4">sale</p>
+              <i class="fa-regular fa-heart absolute text-4xl bottom-4 right-4"></i>
+            </div>
+          </div>
+
+          <div class="w">
+            <div class="relative img">
+              <img src="./media/w2.jpg" alt="">
+              <p class="absolute bg-red-500 px-4 py-2 text-white top-4 left-4">sale</p>
+              <i class="fa-regular fa-heart absolute text-4xl bottom-4 right-4"></i>
+            </div>
+          </div>
+
+          <div class="w">
+            <div class="relative img">
+              <img src="./media/w3.jpg" alt="">
+              <p class="absolute bg-red-500 px-4 py-2 text-white top-4 left-4">sale</p>
+              <i class="fa-regular fa-heart absolute text-4xl bottom-4 right-4"></i>
+            </div>
+          </div>
+
+          <div class="w">
+            <div class="relative img">
+              <img src="./media/w4.jpg" alt="">
+              <p class="absolute bg-red-500 px-4 py-2 text-white top-4 left-4">sale</p>
+              <i class="fa-regular fa-heart absolute text-4xl bottom-4 right-4"></i>
+            </div>
+          </div>
+
+          <div class="w">
+            <div class="relative img">
+              <img src="./media/w5.jpg" alt="">
+              <p class="absolute bg-red-500 px-4 py-2 text-white top-4 left-4">sale</p>
+              <i class="fa-regular fa-heart absolute text-4xl bottom-4 right-4"></i>
+            </div>
+          </div>
+
+          <div class="w">
+            <div class="relative img">
+              <img src="./media/w6.jpg" alt="">
+              <p class="absolute bg-red-500 px-4 py-2 text-white top-4 left-4">sale</p>
+              <i class="fa-regular fa-heart absolute text-4xl bottom-4 right-4"></i>
+            </div>
+          </div>
+
+          <div class="w">
+            <div class="relative img">
+              <img src="./media/w7.jpg" alt="">
+              <p class="absolute bg-red-500 px-4 py-2 text-white top-4 left-4">sale</p>
+              <i class="fa-regular fa-heart absolute text-4xl bottom-4 right-4"></i>
+            </div>
+          </div>
+
+          <div class="w">
+            <div class="relative img">
+              <img src="./media/w8.jpg" alt="">
+              <p class="absolute bg-red-500 px-4 py-2 text-white top-4 left-4">sale</p>
+              <i class="fa-regular fa-heart absolute text-4xl bottom-4 right-4"></i>
+            </div>
+          </div>
+
+        </div>
+       </div>
+
+       <div class="banner text-white p-8 m-4">
+        <div class="banner-container lg:flex justify-around items-center gap-5">
+          <img src="./media/b-1.jpg" alt="" class="">
+          <div class="b-text mt-8 lg:mt-0">
+            <h1 class="text-4xl lg:text-9xl font-extrabold">Limited Offer</h1>
+            <p class="text-2xl lg:text-6xl font-extrabold"> 35% OFF on this for the first 30 Customers</p>
+            <p class="bg-white text-black inline-block p-4 mt-6 rounded">Shop Now</p>
+          </div>
+        </div>
+       </div>
+
+       <div class="input">
+        <h1 class="text-2xl md:text-6xl font-extrabold mt-28 mb-4">Join our News Letter</h1>
+        <p class=" text-xl md:text-3xl mb-8">Signup for our email newspaper to get exclusive discounts, updates, and more</p>
+        <input type="text" name="" id="" class="border border-black p-3"><br>
+        <p class="bg-black inline-block text-white px-6 py-2 mt-4 rounded text-3xl">Subscribe</p>
+       </div>
+
+       <div class="footer text-white p-8 mt-10">
+        <h1 class="text-4xl md:text-7xl font-extrabold mb-4">Nostra</h1>
+        <p class=" text-lg md:text-2xl mb-2">The Standard chunk of Lorem ipsum used since the 1500s is reprodused below for those interest</p>
+        <div class="emoji flex gap-5 text-lg md:text-2xl mb-3">
+          <p><i class="fa-brands fa-instagram"></i></p>
+          <p><i class="fa-brands fa-facebook"></i> </p>
+          <p><i class="fa-brands fa-twitter"></i></p>
+        </div>
+          <p class="text-lg md:text-2xl">&copy; Nostra.com</p>
+      </div>
+
+      <!-- contact -->
+
+      <div class="contact p-6 text-white rounded-xl fixed top-0 hide" >
+        <div class="flex justify-between">
+          <h1 class="mb-5 md:text-4xl font-extrabold">Contact Us</h1>
+          <p class="text-base md:text-lg cursor-pointer close-contact">Close</p>
+        </div>
+        <div class="mb-6 md:px-8">
+            <label for=""
+               class="inline-block">Name:</label>
+            <input type="text" id="name" name="name" placeholder="John doe"
+               class="w-full p-2 md:p-4"/>
+         </div>
+         <div class="mb-6 md:px-8">
+            <label for=""
+               class="inline-block">Email:</label>
+            <input type="text" id="name" name="name" placeholder="abc@gmail.com"
+               class="w-full p-2 md:p-4/>
+         </div>
+         <div class="mb-6 md:px-8">
+            <label for=""
+               class="inline-block">Message:</label>
+            <input type="text" id="name" name="name" placeholder="Message"
+               class="w-full p-2 md:p-6"/>
+         </div>
+         <p class="mt-4 md:mt-8 md:ml-8 inline-block bg-blue-500 p-3 rounded-lg">Submit</p>
+         </div>
+
+         <div class="overlay hide">
+
+         </div>
+
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
